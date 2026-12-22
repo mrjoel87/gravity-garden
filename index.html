@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#3f97ea">
+<title>Gravity Garden</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="fade"></div>
+<div id="hud" class="hidden">
+  <div class="top">
+    <div class="pill"><i class="gem"></i><span class="balance">0</span><small id="rate">+0/min</small><span id="gain"></span></div>
+    <div class="pill" id="worldName">Sky Garden</div>
+    <button id="pauseBtn" class="round" aria-label="Pause">❚❚</button>
+  </div>
+  <button id="jumpBtn" aria-label="Jump">⤒</button>
+</div>
+<div id="stick"><i></i></div>
+<div id="toasts"></div>
+<div id="overlay" class="hidden"></div>
+<div id="boot">Growing your garden…</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
